@@ -6,7 +6,7 @@
 {%block content%}
 <img class="superman" src="{% static 'images/superman.png' %}" alt="">
 <h1>Kurslar</h1>
-<ul>
+<ul class="col">
     {% for kurs in kurslar %}
     <li class='border'>
         <h1>{{kurs.name}}</h1>
