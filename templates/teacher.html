@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{%load static%}
+{%block title%}Teachers Page{% endblock title %}
+
+{%block content%}
+
+<h1>O'qituvchilar</h1>
+<ul>
+    {% for ustoz in ustozlar %}
+    <li>{{ustoz.name}}</li>
+    {%if ustoz.avatar%}
+        <img src="{{ustoz.avatar.url}}" alt="">
+    {%else%}
+        <img src="{% static 'images/user.png' %}" alt="">
+    {%endif%}
+    {% endfor %}
+</ul>
+
+{% endblock content %}
